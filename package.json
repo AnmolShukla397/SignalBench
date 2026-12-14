@@ -1,0 +1,23 @@
+{
+  "name": "signalbench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node server/dev.mjs",
+    "dev": "node server/dev.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "cli": "node dist/cli.mjs"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}

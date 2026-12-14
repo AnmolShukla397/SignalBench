@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-11-30T18:06:58.685Z",
+  "evidence": [
+    {
+      "app": "signalbench",
+      "stableHover": true,
+      "nativeCursor": true,
+      "visibleKeyboardFocus": true
+    }
+  ]
+}

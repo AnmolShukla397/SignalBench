@@ -1,0 +1,7 @@
+{
+  "id": "signalbench",
+  "name": "SignalBench",
+  "port": 9903,
+  "description": "SignalBench freezes binary classifier thresholds on development data before showing holdout metrics",
+  "color": "#ddba22"
+}

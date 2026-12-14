@@ -1,0 +1,11 @@
+node_modules/
+.data/
+.npm-cache/
+npm-cache/
+.taste-skill/
+server/assets.mjs
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store

@@ -1,0 +1,22 @@
+[
+  {
+    "width": 1440,
+    "findings": [
+      {
+        "level": "WARN",
+        "id": "ragged-row",
+        "width": 1440,
+        "message": "1 pair(s) of cards in one row end at different heights (by 135px).",
+        "fix": "Cards that share a row share a bottom edge: balance them by their content (the same number of rows, a block of similar height beside it), or stack them. In testing, ragged rows were marked down every time."
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "findings": []
+  },
+  {
+    "width": 390,
+    "findings": []
+  }
+]
